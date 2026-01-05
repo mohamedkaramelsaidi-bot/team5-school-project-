@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="code.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking4</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="booking">
+    <header class="header">
+        <img src="LOGO.jpg" alt="logo we school" class="LOGO">
+        <h1>We <span class="head">schools</span></h1>
+
+
+        <nav class="navbar">
+            <ul class="list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login </a></li>
+                <li><a href="registration.html">Registration </a></li>
+                <li><a href="booking.html">Booking </a></li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <section class="booking-container">
+        <form action="index.html" class="booking-form">
+            <h2>Booking form</h2>
+            <label>NAME:</label>
+            <input type="text" placeholder="Enter your name" required>
+            <br><br>
+            <label for="">Email:</label>
+            <input type="email" placeholder=" Enter your email" required>
+            <br><br>
+            <label for="">PHONE NUMBER:</label>
+            <input type="number" placeholder="Enter your phone number" required>
+            <br><br>
+            <label for="">Booking data:</label>
+            <input type="date" required>
+            <br><br>
+            <label>CHOOSE COURSE:</label>
+            <select>
+                <option>web</option>
+                <option>telecom</option>
+                <option>network</option>
+                <option>ai</option>
+            </select>
+            <br><br>
+            <label for="">Choose session type:</label>
+                <br>
+                <input type="radio" name="session">morning
+                <br>
+                <input type="radio" name="session">evening
+            
+            <br><br>
+             <label for="">Accept Terms:</label>
+            <input type="checkbox" required>include study
+            <br><br>
+            <label for="file">uploud student card:</label>
+            <input type="file">
+            <label for="">Note:</label>
+            <textarea placeholder="Write any reqests " required></textarea>
+            <br><br>
+             
+            <button class="Bbtn">submit Booking</button>
+
+
+            <br><br>
+
+        </form>
+    </section>
+
+</body>
+
+</html>

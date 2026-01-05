@@ -1,0 +1,403 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+.header {
+    position: static;
+    background-color: white;
+    color: white;
+    padding: 10px 20px;  
+    width: 100%;
+    height: 100px;
+}
+
+.LOGO {
+    width: 80px;
+    height: auto;
+    float: left;
+    margin-right: 20px;
+}
+
+.header h1 {
+    margin: 10px;
+    padding-top: 15px;
+    text-align: center;
+    float: inline-start;
+    color: #6D237D;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+.head {
+    font-style: italic;
+}
+
+
+.navbar {
+    margin-top: 25px;
+    float: right;
+}
+
+
+.navbar ul {
+    list-style-type: none;
+
+}
+
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar a {
+    text-decoration: none;
+    
+    font-size: 20px;
+    margin: 0px 15px;
+    padding: 5px 10px;
+    background: linear-gradient(to bottom right, #6D237D, #f2f2f2);
+    color: white;
+    border-radius: 10px
+}
+
+.section1 {
+    background: linear-gradient(to bottom right, #6D237D, #f2f2f2);
+    display: inline-block;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    height: auto;
+
+}
+
+.img1 {
+    width: 400px;
+    height: auto;
+    float: right;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.content {
+    margin: 20px;
+    padding: 20px;
+    float: left;
+    max-width: 60%;
+
+}
+
+.content h1 {
+    font-size: 40px;
+    color: whitesmoke;
+    margin-bottom: 25px;
+}
+
+.content h2 {
+    font-size: 24px;
+    color: LIGHTGRAY;
+    margin-bottom: 15px;
+
+}
+
+
+
+.content p {
+    font-size: 18px;
+    color: #f2f2f2;
+    line-height: 1.6;
+}
+
+.cont {
+    margin: 5px;
+    padding: 20px;
+    clear: both;
+}
+
+.card {
+    width: 400px;
+    height: auto;
+    text-align: center;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+.card img {
+    width: 182.39px;
+    height: 100px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.cont h1 {
+    font-size: 28px;
+    color: #6D237D;
+    margin-bottom: 20px;
+}
+
+.cont p {
+    font-size: 18px;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.card button {
+    color: #6a1b9a;
+    padding: 7px 30px;
+    font-size: 17px;
+    border: none;
+    margin: 0px 15px;
+   
+}
+
+.end {
+    background: linear-gradient(to bottom right, #6D237D, #e91992);
+    text-align: center;
+    padding: 30px 0px;
+    color: #f5f5f5;
+}
+
+.form1 {
+    width: 400px;
+    margin: auto;
+    box-shadow: 0 5px 15px gray;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 150px;
+    background:linear-gradient(#9b24b9 , white);
+    margin-bottom: 45px;
+    line-height: 25px;
+}
+
+.form1 h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form1 label {
+    display: inline-block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.form1 input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 17;
+    accent-color: #6d237d;
+}
+
+.bcform1 {
+    background-color: #6D237D;
+}
+
+.form1 span {
+    float: right;
+    margin-right: 120px;
+}
+
+.form1 button {
+    width: 100%;
+    padding: 10px;
+    background-color: #6D237D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form1 a {
+    text-align: center;
+    text-decoration: none;
+}
+
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+
+}
+
+.left-side {
+    position:absolute;
+    top: 0;
+    
+
+    left: 0;
+    width: 50%;
+    height: 100vh;
+    background: url('we\ imge.jpg') no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    padding: 40px;
+    margin-top: 98px;
+    display: inline-block;
+
+
+
+
+}
+
+
+.left-side h1 {
+    font-size: 32px;
+    margin-top: 300px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    display: inline-block;
+}
+
+.left-side .logos {
+
+    bottom: 20px;
+    left: 40px;
+
+}
+
+.right-side {
+
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100vh;
+
+    padding: 60px 40px;
+    float: right;
+    margin-top: 10px;
+
+}
+
+.right-side img {
+    width: 300px;
+    height: 200px;
+    margin-left: 120px;
+}
+
+.right-side h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #6a1b9a;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    accent-color: #6a1b9a;
+}
+
+.remember {
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.rememberbutton {
+    width: 100%;
+    padding: 10px;
+    background-color: #6a1b9a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.links {
+    margin-top: 10px;
+    text-align: center;
+    color: #000;
+}
+
+.links a {
+    color: #6a1b9a;
+    text-decoration: none;
+    margin: 0 5px;
+}
+.booking{
+    background:linear-gradient(to right,#7b2ff7, #6a1b9a , #e91992 );
+}
+
+.booking-container {
+    display: block;
+    margin: auto;
+    margin-left: 400px;
+   margin-top: 150px;
+
+}
+
+.booking-form {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+}
+
+.booking-form h2 {
+    text-align: center;
+    color: #7b2ff7;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    accent-color:#7b2ff7 ;
+}
+
+.booking-form input[type="radio"],
+.booking-form input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+    display: inline;
+}
+
+.Bbtn {
+    
+    background: #7b2ff7;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
+
+
